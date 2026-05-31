@@ -1,0 +1,1 @@
+<!DOCTYPE html><html lang='ar' dir='rtl'><head><meta charset='utf-8'><title>الشاهين كارد</title><link rel='stylesheet' href='/public/assets/css/style.css'></head><body>

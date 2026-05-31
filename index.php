@@ -1,0 +1,1 @@
+<?php require 'includes/header.php'; echo '<h1>الشاهين كارد</h1>'; require 'includes/footer.php'; ?>

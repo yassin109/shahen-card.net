@@ -1,0 +1,1 @@
+<form><input placeholder='البريد'><input placeholder='كلمة المرور'></form>
